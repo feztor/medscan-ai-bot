@@ -1,0 +1,9 @@
+aiogram==3.17.0
+mistralai==1.7.1
+python-dotenv==1.0.0
+supabase==2.5.0
+paddleocr==2.8.1
+paddlepaddle==2.6.1
+pillow==10.3.0
+requests==2.31.0
+aiohttp==3.9.1
